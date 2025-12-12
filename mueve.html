@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Imagen Rebotando</title>
+  <style>
+    body {
+      background-color: #0c1f1d;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .bounce {
+      width: 200px;
+      animation: rebotar 1s infinite;
+    }
+
+    @keyframes rebotar {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-30px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.png" alt="Imagen rebotando" class="bounce">
+</body>
+</html>
